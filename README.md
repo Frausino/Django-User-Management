@@ -1,6 +1,6 @@
 # Sistema de Gerenciamento de Usuários - Django (MVP)
 
-Um sistema de autenticação e gerenciamento de usuários desenvolvido com Django Framework, apresentando interface moderna e funcionalidades robustas de segurança.
+Um sistema de autenticação e gerenciamento de usuários desenvolvido com Django Framework, apresentando interface moderna com funcionalidades de segurança.
 
 ## Funcionalidades
 
