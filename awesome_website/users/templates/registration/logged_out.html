@@ -1,0 +1,6 @@
+{% extends "base.html" %} {% block content %}
+<h2>Logout Realizado</h2>
+<p>Você saiu do sistema com sucesso.</p>
+<a href="{% url 'login' %}" class="btn">Fazer Login</a>
+<a href="{% url 'dashboard' %}" class="btn">Voltar ao Início</a>
+{% endblock %}
