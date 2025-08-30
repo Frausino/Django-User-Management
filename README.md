@@ -117,36 +117,6 @@ EMAIL_BACKEND=django.core.mail.backends.smtp.EmailBackend
 | `LANGUAGE_CODE` | Idioma do sistema       | `pt-br`                |
 | `TIME_ZONE`     | Fuso horário            | `America/Sao_Paulo`    |
 
-## Estrutura do Projeto
-
-```
-django-user-management/
-├── .env.example              # Template de configurações
-├── .gitignore               # Arquivos ignorados pelo Git
-├── requirements.txt         # Dependências Python
-├── README.md               # Documentação
-└── awesome_website/        # Projeto Django
-    ├── manage.py          # Gerenciador Django
-    ├── awesome_website/   # Configurações do projeto
-    │   ├── settings.py   # Configurações principais
-    │   ├── urls.py       # Roteamento principal
-    │   └── wsgi.py       # WSGI para produção
-    └── users/            # App de usuários
-        ├── forms.py      # Formulários customizados
-        ├── views.py      # Lógica de negócio
-        ├── urls.py       # URLs do app
-        ├── models.py     # Modelos de dados
-        └── templates/    # Templates HTML
-            ├── base.html
-            ├── users/
-            │   ├── dashboard.html
-            │   └── register.html
-            └── registration/
-                ├── login.html
-                ├── password_change_form.html
-                ├── password_reset_form.html
-                └── ...
-```
 
 ## Funcionalidades Detalhadas
 
